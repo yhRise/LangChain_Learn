@@ -1,0 +1,50 @@
+{
+  content=
+  '我来帮你查询杭州今天的天气。'
+  additional_kwargs={
+  'refusal': None,
+  'reasoning_content': '用户想知道杭州今天的天气。我需要调用get_weather函数，传入城市名"杭州"。'
+} response_metadata={
+  'token_usage': {
+    'completion_tokens': 70,
+    'prompt_tokens': 283,
+    'total_tokens': 353,
+    'completion_tokens_details': {
+      'accepted_prediction_tokens': None,
+      'audio_tokens': None,
+      'reasoning_tokens': 19,
+      'rejected_prediction_tokens': None
+    },
+    'prompt_tokens_details': {
+      'audio_tokens': None,
+      'cached_tokens': 256
+    },
+    'prompt_cache_hit_tokens': 256,
+    'prompt_cache_miss_tokens': 27
+  },
+  'model_provider': 'deepseek',
+  'model_name': 'deepseek-v4-pro',
+  'system_fingerprint': 'fp_9954b31ca7_prod0820_fp8_kvcache_20260402',
+  'id': '57bb9e61-d810-4019-88da-23251197277e',
+  'finish_reason': 'tool_calls',
+  'logprobs': None
+} id='lc_run--019e7d6f-33d9-7841-8942-4ad7619a8885-0' tool_calls=[
+  {
+    'name': 'get_weather',
+    'args': {
+      'city': '杭州'
+    },
+    'id': 'call_00_ANC1Y47jW2IxjeO3ewd56790',
+    'type': 'tool_call'
+  }
+] invalid_tool_calls=[] usage_metadata={
+  'input_tokens': 283,
+  'output_tokens': 70,
+  'total_tokens': 353,
+  'input_token_details': {
+    'cache_read': 256
+  },
+  'output_token_details': {
+    'reasoning': 19
+  }
+}}

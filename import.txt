@@ -1,0 +1,6 @@
+
+--安装langchain依赖
+pip install langchain langchain-community langchain-ollama dashscope chromadb
+
+
+pip install langchain

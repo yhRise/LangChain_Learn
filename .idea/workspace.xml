@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="29139b38-bd53-44b1-a686-092f387e3318" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/Python_Demo.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Agent_Tool.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Agent_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DeepSeek_Demo_01.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DeepSeek_Demo_o2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LangChain_Chat_Model/Bind_Tools_Demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LangChain_Chat_Model/JSON_Dome.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LangChain_Chat_Model/Pydantic_Demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LangChain_Chat_Model/Tools_Demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LangChain_Chat_Model/text.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LangChain_Chat_Model/with_structured_output_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LangChain_Message_Type/AIMessage_Demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LangChain_Message_Type/HumanMessage_Demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LangChain_Message_Type/Img_Demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LangChain_Message_Type/SystemMessage_Demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PromptTemplate_Demo_01.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env_test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/import.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/langchain_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="4.1394620479573184E-119" />
+      <entry key="MS500" value="2.1056625884318928E-24" />
+      <entry key="S2" value="1.204612028970342E-6" />
+      <entry key="S5" value="0.004289835906735314" />
+      <entry key="S10" value="0.06667267379912961" />
+      <entry key="S30" value="0.7187187312255081" />
+      <entry key="S60" value="2.6087757780717062" />
+      <entry key="M2" value="7.3926388380523" />
+      <entry key="M5" value="19.054347590244205" />
+      <entry key="M10" value="29.113562621253138" />
+      <entry key="M15" value="36.041065249416114" />
+      <entry key="M30" value="60.229871220485435" />
+      <entry key="H1" value="118.58559133720777" />
+      <entry key="H2" value="214.6516633473824" />
+      <entry key="H4" value="321.4847759145229" />
+      <entry key="D1" value="483.40516456616336" />
+      <entry key="W1" value="522.1383235744875" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000219114308266" />
+      <entry key="S5" value="1.0190454046653963" />
+      <entry key="S10" value="1.1975378417006988" />
+      <entry key="S30" value="2.3094108432206104" />
+      <entry key="S60" value="3.8107203882866445" />
+      <entry key="M2" value="6.612241650643825" />
+      <entry key="M5" value="13.475565446167971" />
+      <entry key="M10" value="19.41427843272318" />
+      <entry key="M15" value="22.709956517254973" />
+      <entry key="M30" value="32.314357252692105" />
+      <entry key="H1" value="57.79656215087315" />
+      <entry key="H2" value="102.63814089351375" />
+      <entry key="H4" value="152.88860783900924" />
+      <entry key="D1" value="228.07304160278963" />
+      <entry key="W1" value="245.85723615681442" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.6675296102958918E-4" />
+      <entry key="MS500" value="0.17555560946724963" />
+      <entry key="S2" value="0.6473135998279848" />
+      <entry key="S5" value="0.8609881500339549" />
+      <entry key="S10" value="1.1659528536209143" />
+      <entry key="S30" value="2.95644876116969" />
+      <entry key="S60" value="6.351049266264703" />
+      <entry key="M2" value="13.933541867936988" />
+      <entry key="M5" value="32.45618332817365" />
+      <entry key="M10" value="48.46975453053826" />
+      <entry key="M15" value="58.70369710245189" />
+      <entry key="M30" value="92.50429100418556" />
+      <entry key="H1" value="176.33783792671863" />
+      <entry key="H2" value="317.2461274812849" />
+      <entry key="H4" value="474.3395661802032" />
+      <entry key="D1" value="711.4695915014304" />
+      <entry key="W1" value="767.9942284612374" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="3ETFq2O0cephNLc3fc0aip81Kib" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.AIMessage_Demo.executor": "Run",
+    "Python.Agent_demo.executor": "Run",
+    "Python.Bind_Tools_Demo.executor": "Run",
+    "Python.DeepSeek_Demo_01.executor": "Run",
+    "Python.DeepSeek_Demo_o2.executor": "Run",
+    "Python.HumanMessage_Demo.executor": "Run",
+    "Python.Img_Demo.executor": "Run",
+    "Python.JSON_Dome.executor": "Run",
+    "Python.PromptTemplate_Demo_01.executor": "Run",
+    "Python.Pydantic_Demo.executor": "Run",
+    "Python.SystemMessage_Demo.executor": "Run",
+    "Python.deepseek_demo.executor": "Run",
+    "Python.env_test.executor": "Run",
+    "Python.langchain_demo.executor": "Run",
+    "Python.with_structured_output_demo.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/home/hello/soft/project/dev/Pycharm_Project/Python_Demo",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.AIMessage_Demo">
+    <configuration name="AIMessage_Demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python_Demo" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/LangChain_Message_Type" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/LangChain_Message_Type/AIMessage_Demo.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="HumanMessage_Demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python_Demo" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/LangChain_Message_Type" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/LangChain_Message_Type/HumanMessage_Demo.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Img_Demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python_Demo" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/LangChain_Message_Type" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/LangChain_Message_Type/Img_Demo.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="SystemMessage_Demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python_Demo" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/LangChain_Message_Type" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/LangChain_Message_Type/SystemMessage_Demo.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="with_structured_output_demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python_Demo" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/LangChain_Chat_Model" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/LangChain_Chat_Model/with_structured_output_demo.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.AIMessage_Demo" />
+        <item itemvalue="Python.SystemMessage_Demo" />
+        <item itemvalue="Python.Img_Demo" />
+        <item itemvalue="Python.HumanMessage_Demo" />
+        <item itemvalue="Python.with_structured_output_demo" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="29139b38-bd53-44b1-a686-092f387e3318" name="Changes" comment="" />
+      <created>1780194841740</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780194841740</updated>
+      <workItem from="1780194842750" duration="676000" />
+      <workItem from="1780195525746" duration="126000" />
+      <workItem from="1780195666048" duration="45000" />
+      <workItem from="1780195722578" duration="3257000" />
+      <workItem from="1780209902373" duration="8469000" />
+      <workItem from="1780232214265" duration="4682000" />
+      <workItem from="1780316612410" duration="3032000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/main.py</url>
+          <line>8</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Python_Demo$deepseek_demo.coverage" NAME="DeepSeek_Demo_01 Coverage Results" MODIFIED="1780211829382" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_Demo$AIMessage_Demo.coverage" NAME="AIMessage_Demo Coverage Results" MODIFIED="1780320784068" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/LangChain_Message_Type" />
+    <SUITE FILE_PATH="coverage/Python_Demo$SystemMessage_Demo.coverage" NAME="SystemMessage_Demo Coverage Results" MODIFIED="1780320184433" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/LangChain_Message_Type" />
+    <SUITE FILE_PATH="coverage/Python_Demo$Agent_demo.coverage" NAME="Agent_demo Coverage Results" MODIFIED="1780214203433" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_Demo$PromptTemplate_Demo_01.coverage" NAME="PromptTemplate_Demo_01 Coverage Results" MODIFIED="1780212118277" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_Demo$with_structured_output_demo.coverage" NAME="with_structured_output_demo Coverage Results" MODIFIED="1780234345568" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/LangChain_Chat_Model" />
+    <SUITE FILE_PATH="coverage/Python_Demo$env_test.coverage" NAME="env_test Coverage Results" MODIFIED="1780197532673" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_Demo$Bind_Tools_Demo.coverage" NAME="Bind_Tools_Demo Coverage Results" MODIFIED="1780221492469" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/LangChain_Chat_Model" />
+    <SUITE FILE_PATH="coverage/Python_Demo$Img_Demo.coverage" NAME="Img_Demo Coverage Results" MODIFIED="1780319244884" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/LangChain_Message_Type" />
+    <SUITE FILE_PATH="coverage/Python_Demo$DeepSeek_Demo_o2.coverage" NAME="DeepSeek_Demo_o2 Coverage Results" MODIFIED="1780211453855" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_Demo$langchain_demo.coverage" NAME="langchain_demo Coverage Results" MODIFIED="1780198308629" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_Demo$Pydantic_Demo.coverage" NAME="Pydantic_Demo Coverage Results" MODIFIED="1780233325522" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/LangChain_Chat_Model" />
+    <SUITE FILE_PATH="coverage/Python_Demo$HumanMessage_Demo.coverage" NAME="HumanMessage_Demo Coverage Results" MODIFIED="1780317210737" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/LangChain_Message_Type" />
+    <SUITE FILE_PATH="coverage/Python_Demo$JSON_Dome.coverage" NAME="JSON_Dome Coverage Results" MODIFIED="1780233245561" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/LangChain_Chat_Model" />
+  </component>
+</project>
